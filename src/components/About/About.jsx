@@ -1,7 +1,7 @@
 import React from "react";
 import theme_pattern from "../../assets/theme_pattern.svg";
 import "./About.css";
-import profile_img from "../../assets/profile_img.svg";
+import profile_img from "../../assets/about_profile.svg";
 
 const About = () => {
   return (
@@ -51,21 +51,24 @@ const About = () => {
             </div>
           </div>
         </div>
-        <div className="about-achievements">
+        
+      </div>
+      <div className="about-achievements">
             <div className="about-achievement">
                 <h1>3+</h1>
                 <p>YEARS OF EXPERIENCE</p>
             </div>
+            <hr/>
             <div className="about-achievement">
                 <h1>10+</h1>
                 <p>PROJECTS COMPLETED</p>
             </div>
+            <hr/>
             <div className="about-achievement">
                 <h1>7+</h1>
                 <p>HAPPY CLIENTS</p>
             </div>
         </div>
-      </div>
     </div>
   );
 };
