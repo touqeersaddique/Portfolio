@@ -32,3 +32,18 @@
     transform: scale(1.05);
     /* box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.3); */
 }
+.nav-menu li{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+.nav-menu li img{
+    display: flex;
+    margin-top: auto;
+ 
+}
+.anchor-link{
+    text-decoration: none;
+    color: antiquewhite;
+}
