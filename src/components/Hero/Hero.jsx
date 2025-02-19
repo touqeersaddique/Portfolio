@@ -8,11 +8,12 @@ const Hero = () => {
     <div id="home" className="hero">
       <img src={profile_img} alt="" />
       <h1>
-        <span>I&apos;m Majid Ali,</span> MERN Stack Devlepor based in Pakistan
+        <span>I&apos;m Touqeer Siddique,</span> MERN Stack Devlepor based in
+        Pakistan
       </h1>
       <p>
-        i am MERN Stack Devlepor from Lahore,Pakistan with 3 years of experience
-        in multiple companies
+        i am MERN Stack Developer from Lahore,Pakistan with 3 years of
+        experience in multiple companies
       </p>
       <div className="hero-action">
         <div className="hero-connect">
