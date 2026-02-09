@@ -20,7 +20,9 @@
   right: 0;
   z-index: -1;
 }
-
+.about-image{
+  height: 23px;
+}
 .about-sections{
   display: flex;
   gap: 80px;
@@ -119,6 +121,7 @@
   }
   .about-left{
     display: none;
+    height: 23px;
   }
   .about-para{
     font-size: 18px;

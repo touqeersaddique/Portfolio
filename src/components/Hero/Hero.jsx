@@ -1,6 +1,6 @@
 import React from "react";
 import "./Hero.css";
-import profile_img from "../../assets/profile_img.svg";
+import profile_img from "../../assets/asa.jpeg";
 import AnchorLink from "react-anchor-link-smooth-scroll";
 
 const Hero = () => {
@@ -21,7 +21,15 @@ const Hero = () => {
             Connect with me
           </AnchorLink>
         </div>
-        <div className="hero-resume">My resume</div>
+        {/* <div className="hero-resume">My resume</div> */}
+        <a
+  href="/Touqeer_Siddique_Resume.pdf"
+  download="Touqeer_Siddique_Resume.pdf"
+  className="hero-resume"
+>
+  My Resume
+</a>
+
       </div>
     </div>
   );

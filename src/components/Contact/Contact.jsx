@@ -23,11 +23,11 @@ const Contact = () => {
           <div className="contact-details">
             <div className="contact-detail">
               <img src={mail_icon} alt="" />
-              <p>majidali1220@gmail.com</p>
+              <p>touqeersaddique@gmail.com</p>
             </div>
             <div className="contact-detail">
               <img src={phone_icon} alt="" />
-              <p>+92 32 44 886 954</p>
+              <p>+92 336 4316883</p>
             </div>
             <div className="contact-detail">
               <img src={location_icon} alt="" />
